@@ -22,8 +22,6 @@ I'm a full-stack developer and smart contract engineer who builds end-to-end —
  
 On the smart contract side, I work with DeFi protocol patterns — Token Vaults, share-based accounting, EIP-712 off-chain signatures, upgradeable proxies, and security-aware contract design with Foundry. I write contracts I can reason about and test thoroughly, not just deploy and hope.
  
-On the product side, I'm the co-founder and sole technical lead at **[Unigram](https://unigram.ng)** — a campus social platform built from scratch for Nigerian university students, featuring real-time chat with E2E encryption, communities, a marketplace, events, and a full PWA deployment on AWS.
- 
 I build for **emerging markets** — where DeFi, stablecoins, and onchain infrastructure aren't abstract concepts but genuine solutions to real financial constraints. That context shapes how I think about what to build and why.
 
 ---
